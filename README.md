@@ -23,7 +23,7 @@ signed response, illustrating the one-turn response pipeline.
 Python 3.10 and a CUDA-enabled PyTorch installation are recommended.
 
 ```bash
-git clone <repository-url> SignGPT
+git clone https://github.com/JunDong-dev/SignGPT.git
 cd SignGPT
 
 conda create -n signgpt python=3.10 -y
